@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>Hi, I'm BIPINKUMAR SHARMA 👋</h1>
+  <h1>Hi, I'm [Your Name] 👋</h1>
   <p><strong>[Your role or what you are learning]</strong></p>
-  <p>📍 MUMBAI · 🌐 <a href="[your-website-url]">Portfolio</a> · 💼 <a href="[your-linkedin-url]">LinkedIn</a></p>
+  <p>📍 [Your location] · 🌐 <a href="[your-website-url]">Portfolio</a> · 💼 <a href="[your-linkedin-url]">LinkedIn</a></p>
 </div>
 
 ---
@@ -34,24 +34,14 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=kumaarsharma9-max&show_icons=true&hide_border=true" alt="GitHub stats for kumaarsharma9-max" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumaarsharma9-max&layout=compact&hide_border=true" alt="Most used languages for kumaarsharma9-max" />
 </p>
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=kumaarsharma9-max&show_icons=true)
 
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kumaarsharma9-max&layout=compact)
 ---
 
 <div align="center">
   Thanks for stopping by! ⭐ Feel free to explore my repositories and connect.
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
