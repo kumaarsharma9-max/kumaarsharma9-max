@@ -1,24 +1,24 @@
 <div align="center">
-  <h1>Hi, I'm [Your Name] 👋</h1>
+  <h1>Hi, I'm Bipinkumar Sharma 👋</h1>
   <p><strong>[Your role or what you are learning]</strong></p>
-  <p>📍 [Your location] · 🌐 <a href="[your-website-url]">Portfolio</a> · 💼 <a href="[your-linkedin-url]">LinkedIn</a></p>
+  <p>📍 Mumbai · 🌐 <a href="[your-website-url]">Portfolio</a> · 💼 <a href="[your-linkedin-url]">LinkedIn</a></p>
 </div>
 
 ---
 
 ## About me
 
-- 🔭 I’m currently working on **[project you’re building]**
-- 🌱 I’m learning **[technology or topic]**
-- 💬 Ask me about **[your areas of expertise]**
-- 📫 Reach me at **[your email]**
+- 🔭 I’m currently working on **machine Learning**
+- 🌱 I’m learning **AI Engineering**
+- 💬 Ask me about **AI Machine Learning**
+- 📫 Reach me at **kumaarsharma9@gmail.com**
 
 ## Tech stack
 
 <!-- Replace these with technologies you actually use. -->
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-00599C?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Machine Learning](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![deep learning](https://img.shields.io/badge/TypeScript-00599C?style=for-the-badge&logo=typescript&logoColor=white)
+![GenAI](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ## Featured projects
