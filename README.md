@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>Hi, I'm [Your Name] 👋</h1>
+  <h1>Hi, I'm BIPINKUMAR SHARMA 👋</h1>
   <p><strong>[Your role or what you are learning]</strong></p>
-  <p>📍 [Your location] · 🌐 <a href="[your-website-url]">Portfolio</a> · 💼 <a href="[your-linkedin-url]">LinkedIn</a></p>
+  <p>📍 MUMBAI · 🌐 <a href="[your-website-url]">Portfolio</a> · 💼 <a href="[your-linkedin-url]">LinkedIn</a></p>
 </div>
 
 ---
