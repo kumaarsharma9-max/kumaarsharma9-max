@@ -1,3 +1,61 @@
+<div align="center">
+  <h1>Hi, I'm [Your Name] 👋</h1>
+  <p><strong>[Your role or what you are learning]</strong></p>
+  <p>📍 [Your location] · 🌐 <a href="[your-website-url]">Portfolio</a> · 💼 <a href="[your-linkedin-url]">LinkedIn</a></p>
+</div>
+
+---
+
+## About me
+
+- 🔭 I’m currently working on **[project you’re building]**
+- 🌱 I’m learning **[technology or topic]**
+- 💬 Ask me about **[your areas of expertise]**
+- 📫 Reach me at **[your email]**
+
+## Tech stack
+
+<!-- Replace these with technologies you actually use. -->
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-00599C?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+## Featured projects
+
+<!-- Add links to your own repositories and a one-line description for each. -->
+- **[Project name](https://github.com/kumaarsharma9-max/REPOSITORY)** — [What it does and what you built it with.]
+- **[Project name](https://github.com/kumaarsharma9-max/REPOSITORY)** — [What it does and what you built it with.]
+- **[Project name](https://github.com/kumaarsharma9-max/REPOSITORY)** — [What it does and what you built it with.]
+
+## GitHub
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kumaarsharma9-max&show_icons=true&hide_border=true" alt="GitHub stats for kumaarsharma9-max" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumaarsharma9-max&layout=compact&hide_border=true" alt="Most used languages for kumaarsharma9-max" />
+</p>
+
+---
+
+<div align="center">
+  Thanks for stopping by! ⭐ Feel free to explore my repositories and connect.
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Kumaarsharma9@gmail.com) 
 
